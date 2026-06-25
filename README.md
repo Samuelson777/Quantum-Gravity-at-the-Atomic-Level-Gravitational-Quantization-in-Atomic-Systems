@@ -174,7 +174,7 @@ This repository contains an independent theoretical research study intended for 
 
 ## License
 
-This project is released under the MIT License unless otherwise specified.
+This project is released under the [MIT License](https://github.com/Samuelson777/Quantum-Gravity-at-the-Atomic-Level-Gravitational-Quantization-in-Atomic-Systems/blob/main/LICENSE) unless otherwise specified.
 
 ---
 
